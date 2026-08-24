@@ -27,13 +27,23 @@ class TestimoniController extends Controller
 
     public function toggleApprove(Testimoni $testimoni)
     {
-        $testimoni->update(['disetujui' => ! $testimoni->disetujui]);
+        $disetujui = ! $testimoni->disetujui;
+
+        $testimoni->update([
+            'disetujui'   => $disetujui,
+            // kalau dibatalkan persetujuannya, otomatis dicopot juga dari home
+            'tampil_home' => $disetujui ? $testimoni->tampil_home : false,
+        ]);
 
         return back()->with('success', 'Status testimoni diupdate.');
     }
 
     public function toggleHome(Testimoni $testimoni)
     {
+        if (! $testimoni->disetujui) {
+            return back()->with('error', 'Testimoni harus disetujui dulu sebelum bisa ditampilkan di home.');
+        }
+
         $testimoni->update(['tampil_home' => ! $testimoni->tampil_home]);
 
         return back()->with('success', 'Status tampil di home diupdate.');

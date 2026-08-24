@@ -40,7 +40,34 @@
 <section class="bg-stone-50 py-20 lg:py-24">
     <div class="max-w-7xl mx-auto px-6 lg:px-10">
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pt-10">
+        <!-- Filter Paket -->
+        <div class="flex flex-wrap items-center justify-center gap-3 mb-10">
+            @php
+                $currentPaket = request('paket');
+            @endphp
+
+            <a href="{{ route('menu') }}"
+               class="px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ !$currentPaket ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
+                Semua
+            </a>
+
+            <a href="{{ route('menu', ['paket' => 'silver']) }}"
+               class="px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ $currentPaket === 'silver' ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
+                Silver
+            </a>
+
+            <a href="{{ route('menu', ['paket' => 'gold']) }}"
+               class="px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ $currentPaket === 'gold' ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
+                Gold
+            </a>
+
+            <a href="{{ route('menu', ['paket' => 'premium']) }}"
+               class="px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ $currentPaket === 'premium' ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
+                Premium
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pt-4">
             @forelse ($menus as $menu)
                 <div class="group bg-white rounded-2xl shadow-sm hover:shadow-lg transition duration-300 overflow-hidden">
 
@@ -78,13 +105,13 @@
                     </div>
                 </div>
             @empty
-                <p class="col-span-4 text-center text-stone-400 py-10">Belum ada menu tersedia.</p>
+                <p class="col-span-4 text-center text-stone-400 py-10">Belum ada menu tersedia untuk paket ini.</p>
             @endforelse
         </div>
 
         @if ($menus->hasPages())
             <div class="mt-14 flex justify-center">
-                {{ $menus->links() }}
+                {{ $menus->appends(request()->query())->links() }}
             </div>
         @endif
 

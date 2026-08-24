@@ -3,7 +3,7 @@
 @section('title', 'Kelola Menu')
 
 @section('content')
-<section class="max-w-6xl mx-auto px-6 py-10">
+<section class="max-w-6xl mx-auto px-6 py-15">
 
     <div class="flex items-center justify-between mb-6 mt-15">
         <h1 class="text-2xl font-bold text-stone-900">Kelola Menu</h1>
@@ -152,16 +152,23 @@
                             </form>
                         </td>
                         <td class="px-6 py-3">
-                            <form action="{{ route('admin.testimoni.home', $testimoni) }}" method="POST">
-                                @csrf
-                                <button type="submit"
-                                        class="text-xs font-semibold px-3 py-1 rounded-full transition
-                                               {{ $testimoni->tampil_home
-                                                    ? 'bg-orange-100 text-orange-600 hover:bg-orange-200'
-                                                    : 'bg-stone-100 text-stone-500 hover:bg-stone-200' }}">
-                                    {{ $testimoni->tampil_home ? 'Tampil' : 'Tidak' }}
-                                </button>
-                            </form>
+                            @if ($testimoni->disetujui)
+                                <form action="{{ route('admin.testimoni.home', $testimoni) }}" method="POST">
+                                    @csrf
+                                    <button type="submit"
+                                            class="text-xs font-semibold px-3 py-1 rounded-full transition
+                                                {{ $testimoni->tampil_home
+                                                        ? 'bg-orange-100 text-orange-600 hover:bg-orange-200'
+                                                        : 'bg-stone-100 text-stone-500 hover:bg-stone-200' }}">
+                                        {{ $testimoni->tampil_home ? 'Tampil' : 'Tidak' }}
+                                    </button>
+                                </form>
+                            @else
+                                <span class="text-xs font-semibold px-3 py-1 rounded-full bg-stone-50 text-stone-300 cursor-not-allowed"
+                                    title="Setujui dulu testimoni ini sebelum bisa ditampilkan di home">
+                                    Tidak
+                                </span>
+                            @endif
                         </td>
                         <td class="px-6 py-3 text-right">
                             <form action="{{ route('admin.testimoni.destroy', $testimoni) }}" method="POST" class="inline"

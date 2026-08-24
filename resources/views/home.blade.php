@@ -261,6 +261,103 @@
     </div>
 </section>
 
+<!-- Why Choose Us -->
+<section class="bg-white py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-6 lg:px-10">
+
+        <!-- HEADER -->
+        <div class="max-w-3xl mx-auto text-center">
+
+            <div class="inline-flex items-center gap-2 mb-5 px-3 py-1.5
+                        bg-amber-100 text-amber-700
+                        text-xs font-bold uppercase tracking-wider rounded-md">
+                <i class="fa-solid fa-star"></i>
+                Kenapa Memilih Kami
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold
+                       text-stone-900 leading-tight tracking-tight">
+                Kenapa Memilih
+                <span class="text-amber-600">
+                    Catering Nusantara?
+                </span>
+            </h1>
+
+            <p class="mt-6 text-stone-500 text-base lg:text-lg leading-relaxed">
+                Kami tidak hanya menyajikan makanan, tetapi juga menghadirkan
+                rasa, kualitas, dan pelayanan terbaik untuk membuat setiap
+                momen Anda menjadi lebih berkesan.
+            </p>
+
+        </div>
+
+
+        <!-- INTRO -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20
+                    items-center mt-20 lg:mt-24">
+
+            <!-- TEXT -->
+            <div>
+
+                <span class="text-amber-600 font-bold text-sm uppercase tracking-wider">
+                    Lebih dari Sekadar Catering
+                </span>
+
+                <h2 class="mt-3 text-3xl sm:text-4xl lg:text-5xl
+                           font-extrabold text-stone-900 leading-tight">
+                    Rasa yang Dibuat
+                    <span class="text-amber-600">
+                        dengan Hati
+                    </span>
+                </h2>
+
+                <p class="mt-6 text-stone-500 text-base lg:text-lg leading-relaxed">
+                    Dari pemilihan bahan hingga hidangan sampai di tangan Anda,
+                    kami memperhatikan setiap detail untuk memastikan kualitas
+                    terbaik dalam setiap sajian.
+                </p>
+
+                <p class="mt-5 text-stone-500 text-base lg:text-lg leading-relaxed">
+                    Kami percaya bahwa makanan yang baik bukan hanya soal rasa,
+                    tetapi juga tentang kualitas, kebersihan, ketepatan waktu,
+                    dan pelayanan yang dapat diandalkan.
+                </p>
+
+            </div>
+
+
+            <!-- QUOTE CARD -->
+            <div class="relative">
+
+                <div class="bg-stone-900 rounded-3xl p-8 lg:p-10 shadow-xl">
+
+                    <div class="w-14 h-14 rounded-full
+                                bg-amber-500/10 text-amber-500
+                                flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-utensils"></i>
+                    </div>
+
+                    <p class="text-white text-2xl lg:text-3xl font-bold leading-snug">
+                        "Kualitas yang Kami Utamakan"
+                    </p>
+
+                    <p class="mt-4 text-white/60 leading-relaxed">
+                        Untuk setiap hidangan dan setiap momen,
+                        kami memberikan yang terbaik dengan penuh perhatian.
+                    </p>
+
+                    <div class="mt-8 flex items-center gap-3">
+                        <div class="h-px w-10 bg-amber-500"></div>
+                        <span class="text-amber-500 text-sm font-semibold">
+                            Catering Nusantara
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
 <!-- Testimoni Pilihan -->
 <section class="bg-stone-900 py-20 lg:py-24">
     <div class="max-w-6xl mx-auto px-6">

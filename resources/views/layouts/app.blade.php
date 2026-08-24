@@ -115,7 +115,7 @@
                         @endauth
                     </div>
 
-                    <a href="https://wa.me/628120000000?text=Halo%20Catering%20Nusantara,%20saya%20ingin%20konsultasi%20mengenai%20paket%20menu%20untuk%20acara%20keluarga/kantor."
+                    <a href="https://wa.me/6287870306031?text=Halo%20Catering%20Nusantara,%20saya%20ingin%20konsultasi%20mengenai%20paket%20menu%20untuk%20acara%20keluarga/kantor."
                        target="_blank"
                        rel="noopener noreferrer"
                        class="flex items-center gap-2 bg-amber-600 hover:bg-amber-500 text-white text-sm lg:text-base
@@ -145,21 +145,19 @@
     </main>
 
     <!-- Footer -->
-<footer class="bg-stone-100 border-t border-stone-200 mt-10">
+<footer class="bg-stone-100 border-t border-stone-200">
     <div class="max-w-6xl mx-auto px-6 py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
         
         <!-- Kolom 1: Pengiriman -->
         <div>
             <h4 class="font-semibold mb-3">Pengiriman</h4>
-            <p class="text-stone-500">Cabang Jakarta Selatan<br>Senin - Minggu: 06.00 - 18.00</p>
-            <p class="text-stone-500 mt-3">Cabang Jakarta Timur<br>Senin - Sabtu: 06.00 - 18.00</p>
+            <p class="text-stone-500">Depan Raja Gadai, Jl. Raya Ciapus, Sukamantri, Kec. Tamansari, Kabupaten Bogor, Jawa Barat</p>
         </div>
 
         <!-- Kolom 2: Hubungi Kami -->
         <div>
             <h4 class="font-semibold mb-3">Hubungi Kami</h4>
-            <p class="text-stone-500"><i class="fa-brands fa-whatsapp mr-1"></i> 0812-0000-000 (Sales)</p>
-            <p class="text-stone-500"><i class="fa-brands fa-whatsapp mr-1"></i> 0812-0000-001 (CS)</p>
+            <p class="text-stone-500"><i class="fa-brands fa-whatsapp mr-1"></i> +62 878-7030-6031</p>
         </div>
 
         <!-- Kolom 3: Informasi -->
@@ -167,8 +165,6 @@
             <h4 class="font-semibold mb-3">Informasi</h4>
             <ul class="text-stone-500 space-y-1">
                 <li><a href="{{ route('tentang') }}" class="hover:text-amber-600 transition">Tentang Kami</a></li>
-                <li><a href="#" class="hover:text-amber-600 transition">FAQ</a></li>
-                <li><a href="#" class="hover:text-amber-600 transition">Syarat dan Ketentuan</a></li>
             </ul>
         </div>
 
