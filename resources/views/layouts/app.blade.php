@@ -14,7 +14,6 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
 
     <style>
-        /* Swup v4 pakai class "is-animating", bukan "is-changing" */
         html.is-animating .transition-main {
             opacity: 0;
         }
@@ -115,14 +114,23 @@
                         @endauth
                     </div>
 
-                    <a href="https://wa.me/6287870306031?text=Halo%20Catering%20Nusantara,%20saya%20ingin%20konsultasi%20mengenai%20paket%20menu%20untuk%20acara%20keluarga/kantor."
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       class="flex items-center gap-2 bg-amber-600 hover:bg-amber-500 text-white text-sm lg:text-base
-                              px-5 lg:px-6 py-2.5 lg:py-3 rounded-full whitespace-nowrap transition duration-300">
-                        <i class="fa-solid fa-utensils"></i>
-                        <span>Pesan Sekarang</span>
-                    </a>
+                    @guest
+                        <a href="https://wa.me/6287870306031?text=Halo%20Catering%20Nusantara,%20saya%20ingin%20konsultasi%20mengenai%20paket%20menu%20untuk%20acara%20keluarga/kantor."
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="flex items-center gap-2 bg-amber-600 hover:bg-amber-500 text-white text-sm lg:text-base
+                                  px-5 lg:px-6 py-2.5 lg:py-3 rounded-full whitespace-nowrap transition duration-300">
+                            <i class="fa-solid fa-utensils"></i>
+                            <span>Pesan Sekarang</span>
+                        </a>
+                    @else
+                        <a href="{{ route('admin.menus.index') }}"
+                           class="flex items-center gap-2 bg-amber-600 hover:bg-amber-500 text-white text-sm lg:text-base
+                                  px-5 lg:px-6 py-2.5 lg:py-3 rounded-full whitespace-nowrap transition duration-300">
+                            <i class="fa-solid fa-user-shield"></i>
+                            <span>Admin</span>
+                        </a>
+                    @endguest
 
                 </div>
                 </div>
@@ -145,69 +153,77 @@
     </main>
 
     <!-- Footer -->
-<footer class="bg-stone-100 border-t border-stone-200">
-    <div class="max-w-6xl mx-auto px-6 py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
-        
-        <!-- Kolom 1: Pengiriman -->
-        <div>
-            <h4 class="font-semibold mb-3">Pengiriman</h4>
-            <p class="text-stone-500">Depan Raja Gadai, Jl. Raya Ciapus, Sukamantri, Kec. Tamansari, Kabupaten Bogor, Jawa Barat</p>
-        </div>
+    <footer class="bg-stone-100 border-t border-stone-200">
+        <div class="max-w-6xl mx-auto px-6 py-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 text-sm">
 
-        <!-- Kolom 2: Hubungi Kami -->
-        <div>
-            <h4 class="font-semibold mb-3">Hubungi Kami</h4>
-            <p class="text-stone-500"><i class="fa-brands fa-whatsapp mr-1"></i> +62 878-7030-6031</p>
-        </div>
-
-        <!-- Kolom 3: Informasi -->
-        <div>
-            <h4 class="font-semibold mb-3">Informasi</h4>
-            <ul class="text-stone-500 space-y-1">
-                <li><a href="{{ route('tentang') }}" class="hover:text-amber-600 transition">Tentang Kami</a></li>
-            </ul>
-        </div>
-
-        <!-- Kolom 4: Peta Lokasi -->
-        <div>
-            <h4 class="font-semibold mb-3">Lokasi Kami</h4>
-            <div class="w-full h-36 rounded-lg overflow-hidden border border-stone-300 shadow-sm">
-                <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31704.616192198915!2d106.73990837910158!3d-6.637356799999993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69cf8b01d708d3%3A0xc9a6312d5ab47a1!2sPecel%20Ayam%2099!5e0!3m2!1sid!2sid!4v1787035706694!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" 
-                    class="w-full h-full border-0" 
-                    allowfullscreen="" 
-                    loading="lazy" 
-                    referrerpolicy="no-referrer-when-downgrade">
-                </iframe>
+            <!-- Kolom 1: Pengiriman -->
+            <div>
+                <h4 class="font-semibold mb-3">Pengiriman</h4>
+                <p class="text-stone-500">Depan Raja Gadai, Jl. Raya Ciapus, Sukamantri, Kec. Tamansari, Kabupaten Bogor, Jawa Barat</p>
             </div>
-            <a 
-                href="https://maps.app.goo.gl/6XWvgdmwHBtaVLys8" 
-                target="_blank" 
-                class="inline-block text-xs text-amber-600 hover:text-amber-700 font-medium mt-2"
-            >
-                Buka di Google Maps <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
-            </a>
+
+            <!-- Kolom 2: Hubungi Kami -->
+            <div>
+                <h4 class="font-semibold mb-3">Hubungi Kami</h4>
+                <p class="text-stone-500"><i class="fa-brands fa-whatsapp mr-1"></i> +62 878-7030-6031</p>
+            </div>
+
+            <!-- Kolom 3: Informasi -->
+            <div>
+                <h4 class="font-semibold mb-3">Informasi</h4>
+                <ul class="text-stone-500 space-y-1">
+                    <li><a href="{{ route('tentang') }}" class="hover:text-amber-600 transition">Tentang Kami</a></li>
+                </ul>
+            </div>
+
+            <!-- Kolom 4: Peta Lokasi -->
+            <div>
+                <h4 class="font-semibold mb-3">Lokasi Kami</h4>
+                <div class="w-full h-36 rounded-lg overflow-hidden border border-stone-300 shadow-sm">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31704.616192198915!2d106.73990837910158!3d-6.637356799999993!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69cf8b01d708d3%3A0xc9a6312d5ab47a1!2sPecel%20Ayam%2099!5e0!3m2!1sid!2sid!4v1787035706694!5m2!1sid!2sid"
+                        style="border:0;"
+                        class="w-full h-full border-0"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                
+                    href="https://maps.app.goo.gl/6XWvgdmwHBtaVLys8"
+                    target="_blank"
+                    class="inline-block text-xs text-amber-600 hover:text-amber-700 font-medium mt-2"
+                >
+                    Buka di Google Maps <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                </a>
+            </div>
+
         </div>
 
-    </div>
-
-    <!-- Copyright -->
-    <div class="text-center text-xs text-stone-400 py-4 border-t border-stone-200">
-        &copy; {{ date('Y') }} Catering Nusantara. All Rights Reserved.
-    </div>
-</footer>
+        <!-- Copyright -->
+        <div class="text-center text-xs text-stone-400 py-4 border-t border-stone-200">
+            &copy; {{ date('Y') }} Catering Nusantara. All Rights Reserved.
+        </div>
+    </footer>
 
     <script src="https://unpkg.com/swup@4/dist/Swup.umd.js"></script>
+    <script>
+        const swup = new Swup({
+            containers: ['#swup'],
+            ignoreVisit: (url, { el } = {}) => el?.closest('.no-swup') != null,
+        });
 
-    <!-- initNavbarScripts di scope global, dipanggil ulang tiap ganti halaman -->
+        swup.hooks.on('page:view', () => {
+            initNavbarScripts();
+        });
+    </script>
+
     <script>
         function initNavbarScripts() {
             const container = document.getElementById('nav-container');
             const underline  = document.getElementById('nav-underline');
             const navLinks   = document.querySelectorAll('.nav-link');
 
-            // Tentuin link aktif berdasarkan URL saat ini (bukan class dari Blade,
-            // karena header nggak ikut di-render ulang sama Swup)
             let activeLink = null;
             navLinks.forEach(link => {
                 const isActive = link.pathname === window.location.pathname;
@@ -251,15 +267,6 @@
         document.addEventListener('DOMContentLoaded', () => {
             initNavbarScripts();
 
-            const swup = new Swup({
-                containers: ['#swup'],
-            });
-
-            swup.hooks.on('page:view', () => {
-                initNavbarScripts();
-            });
-
-            // --- Status aktif untuk anchor link (#section) ---
             document.addEventListener('click', (e) => {
                 const link = e.target.closest('.nav-hash-link');
                 if (!link) return;

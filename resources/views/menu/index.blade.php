@@ -47,22 +47,22 @@
             @endphp
 
             <a href="{{ route('menu') }}"
-               class="px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ !$currentPaket ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
+               class="no-swup px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ !$currentPaket ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
                 Semua
             </a>
 
             <a href="{{ route('menu', ['paket' => 'silver']) }}"
-               class="px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ $currentPaket === 'silver' ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
+               class="no-swup px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ $currentPaket === 'silver' ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
                 Silver
             </a>
 
             <a href="{{ route('menu', ['paket' => 'gold']) }}"
-               class="px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ $currentPaket === 'gold' ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
+               class="no-swup px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ $currentPaket === 'gold' ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
                 Gold
             </a>
 
             <a href="{{ route('menu', ['paket' => 'premium']) }}"
-               class="px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ $currentPaket === 'premium' ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
+               class="no-swup px-5 py-2.5 rounded-full text-sm font-semibold transition duration-200 {{ $currentPaket === 'premium' ? 'bg-amber-500 text-white shadow-md' : 'bg-white text-stone-600 hover:bg-stone-100 border border-stone-200' }}">
                 Premium
             </a>
         </div>

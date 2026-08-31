@@ -28,7 +28,7 @@
                 </div>
 
                 <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-amber-500 text-white p-5 rounded-2xl shadow-xl text-center z-10 hidden sm:block">
-                    <span class="block text-3xl font-extrabold">10+</span>
+                    <span class="block text-3xl font-extrabold">2+</span>
                     <span class="text-xs uppercase font-medium tracking-wider">Tahun Pengalaman</span>
                 </div>
             </div>
@@ -114,15 +114,15 @@
 <section class="bg-amber-600 py-16 text-white px-6 lg:px-10">
     <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
         <div>
-            <span class="block text-4xl sm:text-5xl font-extrabold mb-2">15.000+</span>
+            <span class="block text-4xl sm:text-5xl font-extrabold mb-2">100+</span>
             <span class="text-amber-100 text-sm sm:text-base">Porsi Terlayani</span>
         </div>
         <div>
-            <span class="block text-4xl sm:text-5xl font-extrabold mb-2">500+</span>
+            <span class="block text-4xl sm:text-5xl font-extrabold mb-2">50+</span>
             <span class="text-amber-100 text-sm sm:text-base">Acara Sukses</span>
         </div>
         <div>
-            <span class="block text-4xl sm:text-5xl font-extrabold mb-2">50+</span>
+            <span class="block text-4xl sm:text-5xl font-extrabold mb-2">10+</span>
             <span class="text-amber-100 text-sm sm:text-base">Variasi Menu</span>
         </div>
         <div>

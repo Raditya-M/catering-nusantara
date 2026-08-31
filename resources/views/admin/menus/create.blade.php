@@ -3,7 +3,7 @@
 @section('title', 'Tambah Menu')
 
 @section('content')
-<section class="max-w-xl mx-auto px-6 py-10 mt-15">
+<section class="max-w-xl mx-auto px-6 py-10 mt-17">
     <h1 class="text-2xl font-bold text-stone-900 mb-6">Tambah Menu</h1>
 
     <form action="{{ route('admin.menus.store') }}" method="POST" enctype="multipart/form-data" class="space-y-5">
