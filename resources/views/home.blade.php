@@ -116,7 +116,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             @forelse ($menus as $menu)
                 <a href="{{ route('menu.show', $menu) }}"
-                class="group bg-stone-50 rounded-2xl shadow-sm hover:shadow-lg transition duration-300 overflow-hidden block">
+                class="group bg-white border border-stone-100 rounded-2xl shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 overflow-hidden block text-center">
 
                     <div class="p-3">
                         <div class="relative rounded-xl overflow-hidden aspect-square">
@@ -125,27 +125,27 @@
                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
 
                             <!-- Ribbon pembeda -->
-                            <span class="absolute top-3 left-3 inline-flex items-center gap-1 bg-amber-500 text-white text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full shadow-sm">
+                            <span class="absolute top-3 left-3 inline-flex items-center gap-1 bg-amber-500 text-white text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full shadow-md">
                                 <i class="fa-solid fa-star text-[9px]"></i>
                                 Favorit
                             </span>
                         </div>
                     </div>
 
-                    <div class="px-5 pb-5">
-                        <p class="text-xs text-stone-400 mb-1">
+                    <div class="px-5 pb-6 flex flex-col items-center">
+                        <span class="inline-block text-[11px] font-bold uppercase tracking-wider text-amber-600 bg-amber-50 px-2.5 py-1 rounded-full mb-2">
                             Paket {{ ucfirst($menu->paket) }}
-                        </p>
+                        </span>
 
-                        <h3 class="font-bold text-lg leading-snug text-stone-900 min-h-[3.5rem]">
+                        <h3 class="font-bold text-lg leading-snug text-stone-900 min-h-[3.5rem] flex items-center justify-center px-1">
                             {{ $menu->nama }}
                         </h3>
 
-                        <div class="flex items-center justify-end mt-4">
-                            <span class="font-bold text-lg text-stone-900">
-                                Rp {{ number_format($menu->harga, 0, ',', '.') }}
-                            </span>
-                        </div>
+                        <div class="w-10 h-px bg-stone-200 my-3"></div>
+
+                        <span class="font-extrabold text-xl text-stone-900">
+                            Rp {{ number_format($menu->harga, 0, ',', '.') }}
+                        </span>
                     </div>
                 </a>
             @empty
