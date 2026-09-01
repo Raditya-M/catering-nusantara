@@ -45,10 +45,17 @@
                         <label for="email" class="block text-sm font-medium text-stone-700 mb-1.5">Email</label>
                         <input id="email" type="email" name="email" value="{{ old('email') }}" required autofocus
                                placeholder="nama@email.com"
-                               class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm
-                                      focus:outline-none focus:ring-2 focus:ring-orange-400 focus:border-orange-400">
+                               class="w-full border rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 transition
+                                      @error('email')
+                                          border-red-400 ring-2 ring-red-100 focus:ring-red-300 focus:border-red-400
+                                      @else
+                                          border-stone-300 focus:ring-orange-400 focus:border-orange-400
+                                      @enderror">
                         @error('email')
-                            <p class="text-red-500 text-xs mt-1.5">{{ $message }}</p>
+                            <p class="flex items-center gap-1.5 text-red-500 text-xs mt-1.5">
+                                <i class="fa-solid fa-circle-exclamation text-[11px]"></i>
+                                {{ $message }}
+                            </p>
                         @enderror
                     </div>
 
@@ -58,18 +65,19 @@
                         </div>
                         <input id="password" type="password" name="password" required
                                placeholder="••••••••"
-                               class="w-full border border-stone-300 rounded-xl px-4 py-3 text-sm
-                                      focus:outline-none focus:ring-2 focus:ring-orange-400 focus:border-orange-400">
+                               class="w-full border rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 transition
+                                      @error('email')
+                                          border-red-400 ring-2 ring-red-100 focus:ring-red-300 focus:border-red-400
+                                      @else
+                                          border-stone-300 focus:ring-orange-400 focus:border-orange-400
+                                      @enderror">
                         @error('password')
-                            <p class="text-red-500 text-xs mt-1.5">{{ $message }}</p>
+                            <p class="flex items-center gap-1.5 text-red-500 text-xs mt-1.5">
+                                <i class="fa-solid fa-circle-exclamation text-[11px]"></i>
+                                {{ $message }}
+                            </p>
                         @enderror
                     </div>
-
-                    {{-- <label class="flex items-center gap-2 text-sm text-stone-600">
-                        <input type="checkbox" name="remember"
-                               class="rounded border-stone-300 text-orange-400 focus:ring-orange-400">
-                        Ingat saya
-                    </label> --}}
 
                     <button type="submit"
                             class="w-full bg-orange-400 hover:bg-orange-500 text-white font-semibold py-3 rounded-full transition">

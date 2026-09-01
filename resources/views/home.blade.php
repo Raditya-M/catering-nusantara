@@ -115,13 +115,20 @@
 
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             @forelse ($menus as $menu)
-                <div class="group bg-stone-50 rounded-2xl shadow-sm hover:shadow-lg transition duration-300 overflow-hidden">
+                <a href="{{ route('menu.show', $menu) }}"
+                class="group bg-stone-50 rounded-2xl shadow-sm hover:shadow-lg transition duration-300 overflow-hidden block">
 
                     <div class="p-3">
-                        <div class="rounded-xl overflow-hidden aspect-square">
+                        <div class="relative rounded-xl overflow-hidden aspect-square">
                             <img src="{{ $menu->gambar ? asset('storage/'.$menu->gambar) : asset('images/placeholder.jpg') }}"
-                                 alt="{{ $menu->nama }}"
-                                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                alt="{{ $menu->nama }}"
+                                class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+
+                            <!-- Ribbon pembeda -->
+                            <span class="absolute top-3 left-3 inline-flex items-center gap-1 bg-amber-500 text-white text-[11px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-full shadow-sm">
+                                <i class="fa-solid fa-star text-[9px]"></i>
+                                Favorit
+                            </span>
                         </div>
                     </div>
 
@@ -134,20 +141,13 @@
                             {{ $menu->nama }}
                         </h3>
 
-                        <div class="flex items-center justify-between mt-4">
-                            <a href="{{ route('menu.show', $menu) }}"
-                               class="inline-flex items-center gap-2 border border-amber-500 text-amber-600
-                                      hover:bg-amber-50 text-sm font-semibold px-4 py-2 rounded-full transition">
-                                <i class="fa-solid fa-eye text-xs"></i>
-                                Lihat Menu
-                            </a>
-
+                        <div class="flex items-center justify-end mt-4">
                             <span class="font-bold text-lg text-stone-900">
                                 Rp {{ number_format($menu->harga, 0, ',', '.') }}
                             </span>
                         </div>
                     </div>
-                </div>
+                </a>
             @empty
                 <p class="col-span-4 text-center text-stone-400 py-10">Belum ada menu pilihan tersedia.</p>
             @endforelse

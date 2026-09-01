@@ -51,6 +51,7 @@ class MenuController extends Controller
     {
         $validated = $request->validate([
             'nama'      => 'required|string|max:255',
+            'paket'     => 'required|in:silver,gold,premium',
             'deskripsi' => 'nullable|string',
             'harga'     => 'required|numeric|min:0',
             'gambar'    => 'nullable|image|max:2048',

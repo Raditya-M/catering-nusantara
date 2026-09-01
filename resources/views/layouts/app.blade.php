@@ -189,11 +189,10 @@
                         referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
                 </div>
-                
-                    href="https://maps.app.goo.gl/6XWvgdmwHBtaVLys8"
-                    target="_blank"
-                    class="inline-block text-xs text-amber-600 hover:text-amber-700 font-medium mt-2"
-                >
+                <a href="https://maps.app.goo.gl/6XWvgdmwHBtaVLys8"
+                   target="_blank" 
+                   class="inline-block text-xs text-amber-600 hover:text-amber-700 font-medium mt-2" 
+                >    
                     Buka di Google Maps <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
                 </a>
             </div>
@@ -202,7 +201,7 @@
 
         <!-- Copyright -->
         <div class="text-center text-xs text-stone-400 py-4 border-t border-stone-200">
-            &copy; {{ date('Y') }} Catering Nusantara. All Rights Reserved.
+            &copy; {{ date('Y') }} Catering Nusantara. All Rights Reserved<a href="login" class="text-stone-400 hover:text-amber-700">.</a>
         </div>
     </footer>
 

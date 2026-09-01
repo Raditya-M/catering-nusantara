@@ -5,7 +5,8 @@
 @section('content')
 <section class="max-w-6xl mx-auto px-6 py-15">
 
-    <div class="flex items-center justify-between mb-6 mt-15">
+    <h1 class="text-2xl font-bold text-amber-800 mt-20">Dashboard Admin</h1>
+    <div class="flex items-center justify-between mb-6 ">
         <h1 class="text-2xl font-bold text-stone-900">Kelola Menu</h1>
         <div class="flex gap-3">
             <a href="{{ route('admin.menus.featured') }}"

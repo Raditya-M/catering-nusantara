@@ -55,6 +55,12 @@
                     <span class="text-white/40 font-normal text-sm">/ pcs</span>
                 </p>
 
+                @if ($menu->deskripsi)
+                    <p class="text-white/70 text-sm leading-relaxed mb-6">
+                        {{ $menu->deskripsi }}
+                    </p>
+                @endif
+
                 <div class="space-y-3 pt-6 border-t border-white/10 text-sm text-white/60">
                     <div class="flex items-center gap-2">
                         <i class="fa-solid fa-leaf text-amber-400 w-4"></i>

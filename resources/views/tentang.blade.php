@@ -114,11 +114,11 @@
 <section class="bg-amber-600 py-16 text-white px-6 lg:px-10">
     <div class="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
         <div>
-            <span class="block text-4xl sm:text-5xl font-extrabold mb-2">100+</span>
+            <span class="block text-4xl sm:text-5xl font-extrabold mb-2">500+</span>
             <span class="text-amber-100 text-sm sm:text-base">Porsi Terlayani</span>
         </div>
         <div>
-            <span class="block text-4xl sm:text-5xl font-extrabold mb-2">50+</span>
+            <span class="block text-4xl sm:text-5xl font-extrabold mb-2">100+</span>
             <span class="text-amber-100 text-sm sm:text-base">Acara Sukses</span>
         </div>
         <div>
