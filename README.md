@@ -140,7 +140,7 @@ public/images
 
 **Adit**
 
-GitHub: https://github.com/username
+GitHub: https://github.com/Raditya-M
 
 ---
 
