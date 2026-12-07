@@ -138,9 +138,7 @@ public/images
 
 ## 👨‍💻 Developer
 
-**Adit**
-
-GitHub: https://github.com/Raditya-M
+**Adit** **Yunita** **El**
 
 ---
 
